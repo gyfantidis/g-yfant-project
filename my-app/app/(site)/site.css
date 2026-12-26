@@ -294,3 +294,8 @@ html:not(.os-mode) ::-webkit-scrollbar-thumb { background: var(--bp-rule); }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero-photo { max-width: 420px; }
 }
+.portrait-drawing { background: transparent; }
+.portrait-drawing > div { position: relative; }
+.portrait-drawing svg { position: absolute; inset: 0; }
+.portrait-drawing .drawing-cap { background: var(--bp-bg); }
+.portrait-arrow { fill: var(--bp-ink-3); }

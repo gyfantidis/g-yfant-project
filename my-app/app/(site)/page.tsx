@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import Marker from "@/components/site/Marker";
+import PortraitDrawing from "@/components/site/PortraitDrawing";
 import TitleBlock from "@/components/site/TitleBlock";
 import { WhatIBuildDiagram } from "@/components/site/Diagrams";
 import { CASE_STUDIES, NOW, PROFILE, SERVICES, SOCIALS } from "@/lib/content";
@@ -32,17 +32,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <figure className="drawing hero-photo">
-            <Image
-              src="/portrait-arms-crossed-2026.jpg"
-              alt={PROFILE.name}
-              width={1100}
-              height={1375}
-              sizes="(max-width: 460px) 100vw, 420px"
-              className="photo"
-              priority
-            />
-          </figure>
+          <PortraitDrawing />
         </div>
 
         <div style={{ marginTop: 56 }}>
