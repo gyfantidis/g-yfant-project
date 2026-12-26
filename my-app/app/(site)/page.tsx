@@ -32,7 +32,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <PortraitDrawing />
+          <PortraitDrawing priority />
         </div>
 
         <div style={{ marginTop: 56 }}>

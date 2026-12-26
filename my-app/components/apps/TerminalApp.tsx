@@ -17,7 +17,7 @@ interface HistoryEntry {
 const WELCOME: HistoryEntry = {
   type: "output",
   content: [
-    "Giannis-Yfantidis -OS v1.0.0 — Athens Edition",
+    "Giannis-Yfantidis -OS v1.0.0 — Thessaloniki Edition",
     "Type 'help' for available commands.",
     "",
   ],

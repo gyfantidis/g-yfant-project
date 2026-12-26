@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Marker from "@/components/site/Marker";
+import PortraitDrawing from "@/components/site/PortraitDrawing";
 import TitleBlock from "@/components/site/TitleBlock";
 import { PathDiagram } from "@/components/site/Diagrams";
 import { EDUCATION, EXPERIENCE, PROFILE, SOCIALS } from "@/lib/content";
@@ -44,20 +44,9 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          <figure className="drawing" style={{ maxWidth: 420, justifySelf: "end", width: "100%" }}>
-            <Image
-              src="/portrait-2026.jpg"
-              alt={`${PROFILE.name}`}
-              width={1100}
-              height={1375}
-              sizes="(max-width: 480px) 100vw, 420px"
-              className="photo"
-              priority
-            />
-            <figcaption className="drawing-cap">
-              <span>fig. a — portrait, 2026</span>
-            </figcaption>
-          </figure>
+          <div style={{ maxWidth: 420, justifySelf: "end", width: "100%" }}>
+            <PortraitDrawing figure="standing" priority />
+          </div>
         </div>
       </section>
 

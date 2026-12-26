@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Marker from "@/components/site/Marker";
+import PortraitDrawing from "@/components/site/PortraitDrawing";
 import TitleBlock from "@/components/site/TitleBlock";
 import { PROFILE, SERVICES, SOCIALS } from "@/lib/content";
 
@@ -80,16 +80,7 @@ export default function ServicesPage() {
               <a href={SOCIALS.linkedin} className="btn btn-line" target="_blank" rel="noreferrer">LinkedIn</a>
             </div>
           </div>
-          <figure className="drawing hero-photo">
-            <Image
-              src="/working-laptop-2026.jpg"
-              alt={`${PROFILE.name} working on a laptop`}
-              width={1100}
-              height={1100}
-              sizes="(max-width: 460px) 100vw, 420px"
-              className="photo"
-            />
-          </figure>
+          <PortraitDrawing figure="tablet" />
         </div>
         <div style={{ marginTop: 64 }}>
           <TitleBlock sheet="03 / 05" title="services" />
