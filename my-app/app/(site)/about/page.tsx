@@ -39,7 +39,7 @@ export default function AboutPage() {
                 evaluation harness that keeps everyone honest about the numbers.
               </p>
               <p>
-                I came to software late, studying computer science at the Hellenic Open University. I&apos;m now finishing an MSc in Data
+                I came to software late, studying computer science at the Hellenic Open University. In 2026 I finished an MSc in Data
                 Science and Machine Learning there.
               </p>
             </div>

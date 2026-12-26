@@ -80,7 +80,7 @@ export function processCommand(rawInput: string): CommandResult {
     return {
       lines: [
         "Name:     Giannis Yfantidis",
-        "Title:    DevOps & Full-Stack Engineer",
+        "Title:    AI Engineer",
         "Location: Thessaloniki metropolitan area, Greece",
         "Focus:    🟢 AI-powered products · Full-stack · Cloud",
         "",
@@ -97,9 +97,9 @@ export function processCommand(rawInput: string): CommandResult {
         "I spent 9 years in agricultural IT before pivoting",
         "to software full-time. Best decision I ever made.",
         "",
-        "Currently: building AI agents at Ctrl+Space Labs,",
-        "finishing an MSc in Data Science, and running a",
-        "Greek-language AI content platform on the side.",
+        "Currently: building AI agents at Ctrl+Space Labs",
+        "and running a Greek-language AI content platform",
+        "on the side. Finished an MSc in Data Science in 2026.",
         "",
         "I code with two monitors, bad coffee, and playlists",
         "I'd be embarrassed to share publicly.",
@@ -328,7 +328,7 @@ export function processCommand(rawInput: string): CommandResult {
     ],
     "cat about.txt": [
       "I build systems that scale and interfaces that matter.",
-      "Currently pursuing MSc in Data Science & ML (DAMA).",
+      "MSc in Data Science & ML (DAMA), finished in 2026.",
       "Based in the Thessaloniki metropolitan area, Greece.",
       "",
       "9 years in agricultural IT → full-time software engineer.",

@@ -313,14 +313,14 @@ export function PathDiagram() {
     { label: "EASTH", from: 2009.5, to: 2023.05, kind: "box" },
     { label: "BSc computer science", from: 2017, to: 2022.5, kind: "box" },
     { label: "Ctrl+Space Labs · Gendox", from: 2023.7, to: 2026.9, kind: "line", note: "now" },
-    { label: "MSc data science & ML", from: 2024, to: 2026.9, kind: "box" },
+    { label: "MSc data science & ML", from: 2024.8, to: 2026.55, kind: "box" },
     { label: "historical records extraction", from: 2025.6, to: 2026.9, kind: "line", note: "now" },
   ];
   const ticks = [2009, 2011, 2013, 2015, 2017, 2019, 2021, 2023, 2025, 2027];
   return (
     <Frame
       viewBox="0 0 960 250"
-      label="Timeline: EASTH from 2009 to 2023, a BSc in computer science from 2017 to 2022, Ctrl+Space Labs since 2023, an MSc in data science and machine learning since 2024, and the historical records extraction project since 2025."
+      label="Timeline: EASTH from 2009 to 2023, a BSc in computer science from 2017 to 2022, Ctrl+Space Labs since 2023, an MSc in data science and machine learning from 2024 to 2026, and the historical records extraction project since 2025."
       caption="fig. b — the path so far"
       scale="1 col = 2 years"
     >

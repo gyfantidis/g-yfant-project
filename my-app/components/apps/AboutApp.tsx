@@ -97,7 +97,7 @@ export default function AboutApp() {
               marginBottom: 10,
             }}
           >
-            DevOps &amp; Full-Stack Engineer
+            AI Engineer
           </p>
           <div
             style={{
@@ -139,8 +139,8 @@ export default function AboutApp() {
       >
         Software engineer focused on AI-powered products and scalable systems.
         I work across the full stack — from Spring Boot APIs to React frontends
-        to cloud infrastructure. Currently exploring the intersection of software
-        engineering and machine learning through my MSc at Hellenic Open University.
+        to cloud infrastructure. In 2026 I finished an MSc in Data Science
+        and Machine Learning at the Hellenic Open University.
       </div>
 
       {/* ── Quick stats ── */}

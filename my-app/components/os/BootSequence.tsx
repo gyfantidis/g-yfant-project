@@ -27,7 +27,7 @@ const BOOT_LINES: BootLine[] = [
   { text: "→ running self-check...", speed: 24 },
   { text: "   [✓] full-stack          ok", color: "#00ff88", speed: 14 },
   { text: "   [✓] devops              ok", color: "#00ff88", speed: 14 },
-  { text: "   [✓] MSc DAMA            in progress", color: "#0ea5e9", speed: 14 },
+  { text: "   [✓] MSc DAMA            completed", color: "#00ff88", speed: 14 },
   { text: "   [✓] imposter syndrome   not found", color: "#00ff88", speed: 14 },
   { text: "", speed: 0 },
   { text: "desktop ready. welcome, visitor.", color: "#0ea5e9", speed: 38 },

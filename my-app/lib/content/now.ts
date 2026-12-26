@@ -19,7 +19,7 @@ export const NOW_DATA = {
   studying: [
     {
       label: "MSc DAMA",
-      detail: "Data Science & Machine Learning — Hellenic Open University. 2nd year in progress.",
+      detail: "Data Science & Machine Learning — Hellenic Open University. Finished in July 2026.",
     },
     {
       label: "LLM internals",
