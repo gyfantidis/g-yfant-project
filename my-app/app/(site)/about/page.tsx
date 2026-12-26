@@ -45,7 +45,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div style={{ maxWidth: 420, justifySelf: "end", width: "100%" }}>
-            <PortraitDrawing figure="standing" priority />
+            <PortraitDrawing figure="shirt" priority />
           </div>
         </div>
       </section>

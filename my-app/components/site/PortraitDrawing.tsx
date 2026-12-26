@@ -23,12 +23,12 @@ const FIGURES = {
     lines: "M143 44V22M241 44V22M143 28H241M22 48H128M22 212H128M28 48V212",
     arrows: "M143 28l7-3v6zM241 28l-7-3v6zM28 48l-3 7h6zM28 212l-3-7h6z",
   },
-  standing: {
-    src: "/portrait-standing-2026.webp",
-    alt: `${PROFILE.name}, standing`,
+  shirt: {
+    src: "/portrait-shirt-2026.webp",
+    alt: `${PROFILE.name}, arms crossed`,
     caption: "fig. a — portrait, 2026",
-    lines: "M85 200V16M276 200V16M85 22H276",
-    arrows: "M85 22l7-3v6zM276 22l-7-3v6z",
+    lines: "M22 36H128M22 188H128M28 36V188",
+    arrows: "M28 36l-3 7h6zM28 188l-3-7h6z",
   },
   tablet: {
     src: "/portrait-tablet-2026.webp",
