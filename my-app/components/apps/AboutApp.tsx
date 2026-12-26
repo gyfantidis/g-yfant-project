@@ -67,7 +67,7 @@ export default function AboutApp() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/profile.jpg"
+            src="/profile-2026.jpg"
             alt="Giannis Yfantidis"
             style={{
               width: "100%",

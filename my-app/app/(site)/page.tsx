@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Marker from "@/components/site/Marker";
 import TitleBlock from "@/components/site/TitleBlock";
@@ -8,25 +9,40 @@ export default function Home() {
   return (
     <>
       <section className="sheet sec">
-        <p className="label" style={{ marginBottom: 20 }}>
-          <span className="status-dot" />
-          {PROFILE.locationShort} · available for AI projects
-        </p>
-        <h1 className="h-display">
-          {PROFILE.name}
-          <br />
-          <span className="c-line">AI engineer.</span>
-        </h1>
-        <p className="lede" style={{ marginTop: 24 }}>
-          {PROFILE.intro}
-        </p>
-        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 32 }}>
-          <Link href="/services" className="btn btn-solid">
-            Work with me →
-          </Link>
-          <Link href="/work" className="btn btn-line">
-            See the work
-          </Link>
+        <div className="hero">
+          <div>
+            <p className="label" style={{ marginBottom: 20 }}>
+              <span className="status-dot" />
+              {PROFILE.locationShort} · available for AI projects
+            </p>
+            <h1 className="h-display">
+              {PROFILE.name}
+              <br />
+              <span className="c-line">AI engineer.</span>
+            </h1>
+            <p className="lede" style={{ marginTop: 24 }}>
+              {PROFILE.intro}
+            </p>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 32 }}>
+              <Link href="/services" className="btn btn-solid">
+                Work with me →
+              </Link>
+              <Link href="/work" className="btn btn-line">
+                See the work
+              </Link>
+            </div>
+          </div>
+          <figure className="drawing hero-photo">
+            <Image
+              src="/portrait-arms-crossed-2026.jpg"
+              alt={PROFILE.name}
+              width={1100}
+              height={1375}
+              sizes="(max-width: 460px) 100vw, 420px"
+              className="photo"
+              priority
+            />
+          </figure>
         </div>
 
         <div style={{ marginTop: 56 }}>

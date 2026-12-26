@@ -46,15 +46,16 @@ export default function AboutPage() {
           </div>
           <figure className="drawing" style={{ maxWidth: 420, justifySelf: "end", width: "100%" }}>
             <Image
-              src="/portrait-wad-2026.jpg"
+              src="/portrait-2026.jpg"
               alt={`${PROFILE.name}`}
-              width={880}
-              height={1100}
-              style={{ width: "100%", height: "auto", display: "block", filter: "grayscale(1) contrast(1.05)" }}
+              width={1100}
+              height={1375}
+              sizes="(max-width: 480px) 100vw, 420px"
+              className="photo"
               priority
             />
             <figcaption className="drawing-cap">
-              <span>fig. a — WeAreDevelopers World Congress, 2026</span>
+              <span>fig. a — portrait, 2026</span>
             </figcaption>
           </figure>
         </div>

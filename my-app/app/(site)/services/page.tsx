@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Marker from "@/components/site/Marker";
 import TitleBlock from "@/components/site/TitleBlock";
 import { PROFILE, SERVICES, SOCIALS } from "@/lib/content";
@@ -69,12 +70,26 @@ export default function ServicesPage() {
 
       <section className="sheet sec" id="contact">
         <Marker n="04">Contact</Marker>
-        <p className="h2" style={{ maxWidth: "26ch" }}>
-          Tell me what you&apos;re working with and what should come out the other end.
-        </p>
-        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
-          <a href={`${SOCIALS.email}?subject=Project`} className="btn btn-solid">{PROFILE.email}</a>
-          <a href={SOCIALS.linkedin} className="btn btn-line" target="_blank" rel="noreferrer">LinkedIn</a>
+        <div className="hero">
+          <div>
+            <p className="h2" style={{ maxWidth: "26ch" }}>
+              Tell me what you&apos;re working with and what should come out the other end.
+            </p>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
+              <a href={`${SOCIALS.email}?subject=Project`} className="btn btn-solid">{PROFILE.email}</a>
+              <a href={SOCIALS.linkedin} className="btn btn-line" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </div>
+          <figure className="drawing hero-photo">
+            <Image
+              src="/working-laptop-2026.jpg"
+              alt={`${PROFILE.name} working on a laptop`}
+              width={1100}
+              height={1100}
+              sizes="(max-width: 460px) 100vw, 420px"
+              className="photo"
+            />
+          </figure>
         </div>
         <div style={{ marginTop: 64 }}>
           <TitleBlock sheet="03 / 05" title="services" />

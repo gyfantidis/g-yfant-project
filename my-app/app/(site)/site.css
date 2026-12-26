@@ -285,3 +285,12 @@ html:not(.os-mode) ::-webkit-scrollbar-thumb { background: var(--bp-rule); }
 .foot a:hover { color: var(--bp-line); }
 
 .status-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #5ad19a; margin-right: 8px; vertical-align: 1px; }
+
+/* ── Photos: greyscale, so cyan and amber stay the only colour ── */
+.photo { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.05); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 48px; align-items: center; }
+.hero-photo { width: 100%; }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hero-photo { max-width: 420px; }
+}
